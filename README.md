@@ -13,6 +13,11 @@
 
 > **ArchAI Studio** is a complete architectural studio in the browser. Start from a blank plot and draw a 3D house room by room, or begin from one of 12 fully furnished templates. Every wall, door, window, roof, piece of furniture and landscape feature is generated locally with code — no cloud, no AI APIs, no API keys, no downloaded models, no external fonts or HDRIs. Open the studio, click a room, draw a wall, place a sofa, ask the local copilot to add a fireplace, and walk through the finished house in first/third person.
 
+> [!IMPORTANT]
+> ### © Copyright & Usage Restrictions — SNSX Product
+> **Copyright © 2027 Satya Narayan Sahu. All rights reserved.**
+> ArchAI Studio (Class 2) is an **SNSX Product**, developed and owned by **Satya Narayan Sahu**. **No one is allowed to copy, download, reproduce, modify, distribute, or use this project — in whole or in part — for commercial purposes or for development of any kind without the permission of Satya Narayan Sahu.** Everything in this repository is under the ownership of **Satya Narayan Sahu**, the developer and the owner of this project. Unauthorized use is strictly restricted and prohibited. See [Copyright & usage restrictions](#copyright--usage-restrictions) and [`LICENSE`](LICENSE).
+
 <p align="center">
   <img src="docs/demo.gif" alt="ArchAI Studio — the full 101-second demo tour playing automatically: Homes hub, draw a 3D house, 3D Studio, Interior 3D, boy/girl walkthrough, ArchAI copilot, simulation" width="100%">
   <br><sub><b>▶ Auto-playing demo</b> — the complete 101-second tour starts playing by itself right here on page load; nothing to click or download. Full-quality MP4: <a href="docs/demo.mp4">docs/demo.mp4</a>.</sub>
@@ -39,6 +44,7 @@
 7. [Project structure](#project-structure)
 8. [Verification & quality](#verification--quality)
 9. [Data, privacy & offline guarantees](#data-privacy--offline-guarantees)
+10. [Copyright & usage restrictions](#copyright--usage-restrictions)
 
 ---
 
@@ -481,7 +487,27 @@ ArchAI Studio (Class 2)
 
 ---
 
+## Copyright & usage restrictions
+
+**© 2027 Satya Narayan Sahu — SNSX Product. All rights reserved.**
+
+ArchAI Studio (Class 2) is an **SNSX Product**. The project and everything in this repository — source code, backend and frontend code, algorithms, 3D assets, procedural models, interior designs, avatars, templates, UI, documentation, screenshots, demo video/GIF and all generated content — are the exclusive property of **Satya Narayan Sahu**, the developer and the owner of this project. Everything is under Satya Narayan Sahu and all rights are reserved.
+
+**No one is allowed to copy, download, or use the project — in whole or in part — for commercial purposes or for development without the permission of Satya Narayan Sahu.** Without prior written permission from the owner, you may not:
+
+- copy, download, clone, mirror, scrape or reproduce the project or any part of it;
+- modify, adapt, reverse engineer or create derivative works from it;
+- distribute, publish, share, sublicense, sell or transfer it to any third party;
+- use it for **commercial purposes** of any kind; or
+- use it for **development** of any other product, service, project or work (commercial or non-commercial).
+
+Viewing this repository or README on GitHub grants no licence or right to copy, download, modify, distribute or use the project. Any permission to copy, download, or use the project for commercial purposes or development must be obtained directly from **Satya Narayan Sahu**, the developer and owner, in writing. Unauthorized use is strictly restricted and prohibited. Read the full terms in [`LICENSE`](LICENSE).
+
+---
+
 <p align="center">
-  <b>ArchAI Studio — Class 2</b><br>
-  <sub>Plan it. Draw it. Build it. Furnish it. Walk through it. All on your machine.</sub>
+  <b>ArchAI Studio — Class 2</b> · An <b>SNSX Product</b><br>
+  <sub>Plan it. Draw it. Build it. Furnish it. Walk through it. All on your machine.</sub><br>
+  <sub><b>© 2027 Satya Narayan Sahu</b> — Developer &amp; Owner — SNSX Product. All rights reserved.<br>
+  Copying, downloading, commercial use, or development without permission is strictly restricted and prohibited.</sub>
 </p>
