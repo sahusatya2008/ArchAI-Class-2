@@ -14,8 +14,8 @@
 > **ArchAI Studio** is a complete architectural studio in the browser. Start from a blank plot and draw a 3D house room by room, or begin from one of 12 fully furnished templates. Every wall, door, window, roof, piece of furniture and landscape feature is generated locally with code — no cloud, no AI APIs, no API keys, no downloaded models, no external fonts or HDRIs. Open the studio, click a room, draw a wall, place a sofa, ask the local copilot to add a fireplace, and walk through the finished house in first/third person.
 
 <p align="center">
-  <a href="docs/demo.mp4"><img src="docs/screenshots/08-interior-overview.png" alt="ArchAI Studio — whole-floor Interior 3D overview of the Modern Villa showcase" width="100%"></a>
-  <br><sub><b>▶ <a href="docs/demo.mp4">Watch the 101-second labeled demo recording (docs/demo.mp4)</a></b> — or keep scrolling for the full feature tour.</sub>
+  <img src="docs/demo.gif" alt="ArchAI Studio — the full 101-second demo tour playing automatically: Homes hub, draw a 3D house, 3D Studio, Interior 3D, boy/girl walkthrough, ArchAI copilot, simulation" width="100%">
+  <br><sub><b>▶ Auto-playing demo</b> — the complete 101-second tour starts playing by itself right here on page load; nothing to click or download. Full-quality MP4: <a href="docs/demo.mp4">docs/demo.mp4</a>.</sub>
 </p>
 
 ---
@@ -44,7 +44,7 @@
 
 ## Demo recording
 
-[**▶ `docs/demo.mp4`**](docs/demo.mp4) — 1280×800, 30 fps, ~101 s, with labeled chapter captions burned into the video. The tour is recorded live from the running app via Chrome DevTools Protocol (no mockups, no post-editing of the UI):
+[**▶ `docs/demo.mp4`**](docs/demo.mp4) — 1280×800, 30 fps, ~101 s, with labeled chapter captions burned into the video. The tour is recorded live from the running app via Chrome DevTools Protocol (no mockups, no post-editing of the UI). The same full tour is embedded as a lightweight, looping, **auto-playing GIF** (`docs/demo.gif`, 800×500, 8 fps, 6.3 MB) so it plays inline in this README for everyone with no click and no download:
 
 | Time | Chapter |
 |---|---|
@@ -61,7 +61,8 @@
 | 1:34 | **Simulation** — energy, cost, zoning and structure scores |
 
 <p align="center">
-  <video src="docs/demo.mp4" controls poster="docs/screenshots/04-studio-3d.png" width="100%"></video>
+  <img src="docs/demo.gif" alt="ArchAI Studio — auto-playing full demo recording (GIF)" width="100%">
+  <br><sub><b>Auto-playing demo (looping GIF, 800×500, 8 fps).</b> Full-quality 1280×800 MP4 with controls: <a href="docs/demo.mp4">docs/demo.mp4</a></sub>
 </p>
 
 ---
@@ -453,7 +454,7 @@ ArchAI Studio (Class 2)
   - walkthrough: boy/girl switch, spawn validity in furnished and unfurnished rooms, W movement, turning, jump, doorway travel;
   - copilot: command suite across all command families + generative briefs, what-if → “yes” apply;
   - `ERRORS []` (no uncaught page errors) across the final capture and demo sessions.
-- **Visual documentation:** all README screenshots and `docs/demo.mp4` were captured from the live running build (screencast frames at 30 fps with ffmpeg `drawtext` chapter captions).
+- **Visual documentation:** all README screenshots and `docs/demo.mp4` were captured from the live running build (screencast frames at 30 fps with ffmpeg `drawtext` chapter captions). `docs/demo.gif` is a palette-optimized, looping, auto-playing transcode of the same recording so the demo plays directly in the README.
 
 ### What was verified in the final capture session
 
