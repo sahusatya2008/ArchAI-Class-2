@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.coverage
+htmlcov/
+
+# Build output
+dist/
+frontend/dist/
+*.tsbuildinfo
+
+# Local runtime data / logs
+*.log
+.env
+.env.*
+!.env.example
+backend/archai.db
+backend/archai.db-*
+backend/*.sqlite
+backend/*.sqlite3
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Scratch
+.scratch/
